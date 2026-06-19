@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WTS Tech eCommerce
 
 A full-stack eCommerce platform inspired by Star Tech Bangladesh's design structure and user experience. Built with PHP 8+ MVC architecture, optimized for cPanel shared hosting.
@@ -135,3 +136,6 @@ BKASH_APP_SECRET=your_app_secret
 ## License
 
 Proprietary - WTS Tech Ltd.
+=======
+
+>>>>>>> 958fd0a9369b1157cd46dc1060e1320ba8cd5942
